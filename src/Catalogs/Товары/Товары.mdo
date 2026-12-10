@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="014a36d3-443a-4dd3-b820-6e21e5d59217">
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="014a36d3-443a-4dd3-b820-6e21e5d59217">
   <producedTypes>
     <objectType typeId="33e54795-c982-43ca-88a8-222be15af2fd" valueTypeId="e1ca1d3b-ae08-4006-aa32-cfb23c50ece5"/>
     <refType typeId="b7e98899-78c0-41db-8ed6-d299eb99c0fb" valueTypeId="ad851f46-fc0c-4382-96de-c91051f8ecf0"/>
@@ -30,4 +30,22 @@
   <defaultPresentation>AsDescription</defaultPresentation>
   <editType>InDialog</editType>
   <choiceMode>BothWays</choiceMode>
+  <attributes uuid="0454c2ee-5bb1-49d1-ae24-b4b7b51784ea">
+    <name>РеквизитПервогоРазработчика</name>
+    <synonym>
+      <key>ru</key>
+      <value>Реквизит первого разработчика</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
 </mdclass:Catalog>
