@@ -30,6 +30,24 @@
   <defaultPresentation>AsDescription</defaultPresentation>
   <editType>InDialog</editType>
   <choiceMode>BothWays</choiceMode>
+  <attributes uuid="78464705-dfe1-4306-8823-5b9d2c343a4d">
+    <name>РеквизитРазрабВторой</name>
+    <synonym>
+      <key>ru</key>
+      <value>Реквизит разраб второй</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>10</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
   <attributes uuid="0454c2ee-5bb1-49d1-ae24-b4b7b51784ea">
     <name>РеквизитПервогоРазработчика</name>
     <synonym>
