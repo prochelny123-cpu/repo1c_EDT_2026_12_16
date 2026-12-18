@@ -40,5 +40,6 @@
     <languageCode>ru</languageCode>
   </languages>
   <commonCommands>CommonCommand.НайтиТоварПоНазванию</commonCommands>
+  <catalogs>Catalog.Сотрудники</catalogs>
   <catalogs>Catalog.Товары</catalogs>
 </mdclass:Configuration>
