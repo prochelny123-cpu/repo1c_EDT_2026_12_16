@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="cae2ce89-9168-45e3-88a3-128fa4e2b64c">
+  <producedTypes>
+    <objectType typeId="6549f268-874e-4b24-ad54-515f783c79fc" valueTypeId="93ac48ed-3bb9-4e72-a2cd-c82f695ff5ca"/>
+    <refType typeId="16acd8b8-6bf9-4615-a4d9-49690a3aa30e" valueTypeId="2ec54d29-47ff-4bb8-a7c5-0cf45e4396b6"/>
+    <selectionType typeId="160e3505-eb20-462c-a909-afddeccea38f" valueTypeId="4ff6e616-03e1-45c1-b8a4-369d1c7b5d94"/>
+    <listType typeId="eef56d29-6438-421b-bf0a-9e15a2dcad00" valueTypeId="03896d18-632a-482a-9b2a-d5d03ce70abe"/>
+    <managerType typeId="64e2cc5e-b877-4cde-a389-2ffca1c4f49c" valueTypeId="e5d1f0ee-1a00-47e9-9356-b07cf69ba42e"/>
+  </producedTypes>
+  <name>ПродажаТовара</name>
+  <synonym>
+    <key>ru</key>
+    <value>Продажа товара</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.ПродажаТовара.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="e61fa78c-3a83-4204-b824-ef7579e7fdf2">
+    <name>Товар</name>
+    <synonym>
+      <key>ru</key>
+      <value>Товар</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Товары</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="ffc98f5c-4f55-42ab-a360-b3dce1416ffd">
+    <name>Количество</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Document>
